@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1469375,
       "digest": "sha256:0157220fe81bb54f8c994f64079819eb413f0942bf4316ee3a0e59638bd4c1aa",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-07-11T06:35:34Z",
       "updated_at": "2026-07-11T06:35:35Z",
       "browser_download_url": "https://github.com/ronilan/rusticon/releases/download/v0.3.0/rusticon-terminal-windows.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2017019,
       "digest": "sha256:9a6acbc6d0b05be77a8ca0f2479c40deb38856605252aa3dcd8d2ef33fe32dcf",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-07-11T06:35:34Z",
       "updated_at": "2026-07-11T06:35:35Z",
       "browser_download_url": "https://github.com/ronilan/rusticon/releases/download/v0.3.0/rusticon-windows-native.zip"
