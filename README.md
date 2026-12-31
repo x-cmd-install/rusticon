@@ -14,11 +14,11 @@ x install rusticon
 
 ## Code insight
 
-Total: **10,339** lines of code across **142** files in the top 5 languages.
+Total: **10,332** lines of code across **142** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 5,933 | 205 | 840 | 124 |
+| Rust | 5,926 | 205 | 840 | 124 |
 | Svg | 3,612 | 14 | 14 | 14 |
 | Css | 376 | 72 | 52 | 1 |
 | PowerShell | 115 | 54 | 21 | 2 |
@@ -33,7 +33,7 @@ Total: **10,339** lines of code across **142** files in the top 5 languages.
 ## Release
 
 - **Latest**: `latest` (2026-07-30)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-31
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **10,339** lines of code across **142** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 225
+- **Releases**: 9 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 21 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 23 |
-| last180d | 2026-07-03 | 2 | 0 | 0 | 0 | 0 | 69 |
-| 360d | 2026-01-04 | 2 | 0 | 0 | 1 | 0 | 144 |
-| last720d | 2025-01-09 | 9 | 0 | 0 | 2 | 0 | 225 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 27 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 29 |
+| last180d | 2026-07-04 | 2 | 0 | 0 | 0 | 0 | 75 |
+| 360d | 2026-01-05 | 2 | 0 | 0 | 1 | 0 | 150 |
+| last720d | 2025-01-10 | 9 | 0 | 0 | 2 | 0 | 231 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for rusticon lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:21:06Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:23:30Z._
